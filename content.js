@@ -2,6 +2,29 @@
 window.CONTENT = {
   "projects": [
     {
+      "id": "prima",
+      "title": "Prima",
+      "kicker": "",
+      "subtitle": [],
+      "type": "Plan (AutoCAD)",
+      "lieu": "",
+      "annee": "2026",
+      "hidden": false,
+      "text": [],
+      "details": [],
+      "link": {
+        "label": "",
+        "url": ""
+      },
+      "images": [
+        "gif-prima.gif"
+      ],
+      "layout": "libre",
+      "freeSize": 100,
+      "seed": 1,
+      "heart": {}
+    },
+    {
       "id": "setentaanosenunacasa",
       "title": "Setenta años en una casa",
       "subtitle": [],
@@ -624,15 +647,6 @@ window.CONTENT = {
   "atlas": [
     [
       {
-        "image": "atlascopro-axos.gif",
-        "project": "atlascoproprietes",
-        "col": 364,
-        "width": 364,
-        "offset": 0,
-        "caption": "",
-        "align": "centre"
-      },
-      {
         "image": "capture-decran-2026-11-11-a-16-33-48.png",
         "project": "setentaanosenunacasa",
         "col": 548,
@@ -642,10 +656,10 @@ window.CONTENT = {
         "align": "centre"
       },
       {
-        "image": "gif-prima.gif",
-        "project": "setentaanosenunacasa",
-        "col": 328,
-        "width": 328,
+        "image": "atlascopro-axos.gif",
+        "project": "atlascoproprietes",
+        "col": 364,
+        "width": 364,
         "offset": 0,
         "caption": "",
         "align": "centre"
@@ -653,14 +667,25 @@ window.CONTENT = {
     ],
     [
       {
-        "image": "image02.jpg",
-        "project": "unaciudaddentrodelaciudad",
-        "col": 299,
-        "width": 299,
+        "image": "gif-prima.gif",
+        "project": "prima",
+        "col": 458,
+        "width": 450,
         "offset": 0,
         "caption": "",
-        "align": "centre"
+        "align": "droite"
       },
+      {
+        "image": "ciudad-1.jpg",
+        "project": "unaciudaddentrodelaciudad",
+        "col": 370,
+        "width": 370,
+        "offset": 0,
+        "caption": "",
+        "align": "droite"
+      }
+    ],
+    [
       {
         "image": "image05.jpg",
         "project": "championnes",
