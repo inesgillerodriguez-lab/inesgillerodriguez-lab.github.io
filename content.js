@@ -3,11 +3,11 @@ window.CONTENT = {
   "projects": [
     {
       "id": "prima",
-      "title": "Prima",
+      "title": "La galerie",
       "kicker": "",
       "subtitle": [],
-      "type": "Plan (AutoCAD)",
-      "lieu": "",
+      "type": "Concours",
+      "lieu": "Prima (shortlisted)",
       "annee": "2026",
       "hidden": false,
       "text": [],
@@ -667,7 +667,7 @@ window.CONTENT = {
     ],
     [
       {
-        "image": "gif-prima.gif",
+        "image": "gif-prima-2.gif",
         "project": "prima",
         "col": 501,
         "width": 413,
