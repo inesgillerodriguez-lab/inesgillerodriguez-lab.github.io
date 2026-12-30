@@ -640,6 +640,15 @@ window.CONTENT = {
         "offset": 0,
         "caption": "",
         "align": "centre"
+      },
+      {
+        "image": "capture-decran-2026-12-28-a-18-25-35-2.png",
+        "project": "setentaanosenunacasa",
+        "col": 328,
+        "width": 328,
+        "offset": 0,
+        "caption": "",
+        "align": "centre"
       }
     ],
     [
