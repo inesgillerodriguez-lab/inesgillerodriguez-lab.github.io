@@ -5,7 +5,12 @@ window.CONTENT = {
       "id": "prima",
       "title": "La galerie",
       "kicker": "",
-      "subtitle": [],
+      "subtitle": [
+        {
+          "text": "",
+          "url": ""
+        }
+      ],
       "type": "Concours",
       "lieu": "Prima (shortlisted)",
       "annee": "2026",
