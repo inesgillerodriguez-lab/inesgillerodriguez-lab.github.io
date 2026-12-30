@@ -102,6 +102,17 @@
   html { cursor: var(--cursor, auto); }
   a, button, video, .tile, tr.link { cursor: var(--cursor, pointer); }
   .tile:hover .pic img, .tile:hover .pic video { transform: scale(1.02); }   /* léger zoom au survol, qui déborde un peu du cadre */
+  /* vignettes tournées : le cadre prend le nouveau sens de l'image */
+  .tile .pic.rot { position: relative; overflow: hidden; }
+  .tile .pic.rot-180 img, .tile .pic.rot-180 video { transform: rotate(180deg); }
+  .tile:hover .pic.rot-180 img, .tile:hover .pic.rot-180 video { transform: rotate(180deg) scale(1.02); }
+  .tile .pic.rot-90, .tile .pic.rot-270 { aspect-ratio: calc(1 / var(--ar, 1)); }
+  .tile .pic.rot-90 img, .tile .pic.rot-90 video, .tile .pic.rot-270 img, .tile .pic.rot-270 video {
+    position: absolute; top: 50%; left: 50%; width: calc(100% * var(--ar, 1)); max-width: none; height: auto; }   /* largeur avant rotation = hauteur du cadre */
+  .tile .pic.rot-90 img, .tile .pic.rot-90 video { transform: translate(-50%, -50%) rotate(90deg); }
+  .tile .pic.rot-270 img, .tile .pic.rot-270 video { transform: translate(-50%, -50%) rotate(-90deg); }
+  .tile:hover .pic.rot-90 img, .tile:hover .pic.rot-90 video { transform: translate(-50%, -50%) rotate(90deg) scale(1.02); }
+  .tile:hover .pic.rot-270 img, .tile:hover .pic.rot-270 video { transform: translate(-50%, -50%) rotate(-90deg) scale(1.02); }
   @media (prefers-reduced-motion: reduce) { .tile:hover .pic img, .tile:hover .pic video { transform: none; } }
   .tile span { display: block; margin-top: calc(15 * var(--u)); }
 
@@ -336,7 +347,14 @@ C.atlas.forEach(rowItems => {
     const a = document.createElement("a");
     a.className = "tile"; a.href = "#" + t.project;
     a.style.cssText = `--c:${t.col};--w:${t.width};--o:${t.offset}`;
-    const pic = txt("div", "", "pic"); pic.append(img(t.image, p ? p.title : "", true));
+    const pic = txt("div", "", "pic"); const im = img(t.image, p ? p.title : "", true); pic.append(im);
+    // rotation choisie dans le back office (90, 180, 270°)
+    const rot = (+t.rotate || 0) % 360;
+    if (rot) {
+      pic.classList.add("rot", "rot-" + rot);
+      const fit = () => { const w = im.naturalWidth || im.videoWidth, h = im.naturalHeight || im.videoHeight; if (w && h) pic.style.setProperty("--ar", w / h); };
+      im.addEventListener(im.tagName === "VIDEO" ? "loadedmetadata" : "load", fit); fit();
+    }
     a.append(pic, txt("span", t.caption || (p ? p.title : "")));
     row.append(a);
   });

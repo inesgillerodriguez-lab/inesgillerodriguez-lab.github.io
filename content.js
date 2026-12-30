@@ -649,7 +649,7 @@ window.CONTENT = {
       {
         "image": "capture-decran-2026-11-11-a-16-33-48.png",
         "project": "setentaanosenunacasa",
-        "col": 548,
+        "col": 568,
         "width": 548,
         "offset": 0,
         "caption": "",
@@ -669,20 +669,21 @@ window.CONTENT = {
       {
         "image": "gif-prima.gif",
         "project": "prima",
-        "col": 410,
-        "width": 405,
+        "col": 413,
+        "width": 413,
         "offset": 0,
         "caption": "",
-        "align": "droite"
+        "align": "reparti"
       },
       {
         "image": "ciudad-1.jpg",
         "project": "unaciudaddentrodelaciudad",
-        "col": 581,
-        "width": 370,
-        "offset": 0,
+        "col": 536,
+        "width": 339,
+        "offset": -72,
         "caption": "",
-        "align": "droite"
+        "align": "reparti",
+        "rotate": 90
       }
     ],
     [
