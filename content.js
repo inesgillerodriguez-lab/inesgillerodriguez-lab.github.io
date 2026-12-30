@@ -16,7 +16,12 @@ window.CONTENT = {
       "annee": "2026",
       "hidden": false,
       "text": [],
-      "details": [],
+      "details": [
+        {
+          "label": "Équipe",
+          "value": "Mayeul Teppe-Dupelot"
+        }
+      ],
       "link": {
         "label": "",
         "url": ""
