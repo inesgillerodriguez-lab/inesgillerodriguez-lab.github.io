@@ -669,20 +669,20 @@ window.CONTENT = {
       {
         "image": "gif-prima.gif",
         "project": "prima",
-        "col": 413,
+        "col": 501,
         "width": 413,
         "offset": 0,
         "caption": "",
-        "align": "reparti"
+        "align": "centre"
       },
       {
         "image": "ciudad-1.jpg",
         "project": "unaciudaddentrodelaciudad",
-        "col": 536,
-        "width": 339,
-        "offset": -72,
+        "col": 508,
+        "width": 341,
+        "offset": 0,
         "caption": "",
-        "align": "reparti",
+        "align": "centre",
         "rotate": 90
       }
     ],
