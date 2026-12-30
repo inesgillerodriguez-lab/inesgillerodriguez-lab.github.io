@@ -2,39 +2,6 @@
 window.CONTENT = {
   "projects": [
     {
-      "id": "prima",
-      "title": "La galerie",
-      "kicker": "",
-      "subtitle": [
-        {
-          "text": "",
-          "url": ""
-        }
-      ],
-      "type": "Concours",
-      "lieu": "Prima (shortlisted)",
-      "annee": "2026",
-      "hidden": false,
-      "text": [],
-      "details": [
-        {
-          "label": "Équipe",
-          "value": "Mayeul Teppe-Dupelot"
-        }
-      ],
-      "link": {
-        "label": "",
-        "url": ""
-      },
-      "images": [
-        "gif-prima.gif"
-      ],
-      "layout": "libre",
-      "freeSize": 100,
-      "seed": 1,
-      "heart": {}
-    },
-    {
       "id": "setentaanosenunacasa",
       "title": "Setenta años en una casa",
       "subtitle": [],
@@ -137,6 +104,39 @@ window.CONTENT = {
       "subtitle": [],
       "heart": {},
       "ficheAuto": false
+    },
+    {
+      "id": "prima",
+      "title": "La galerie",
+      "kicker": "",
+      "subtitle": [
+        {
+          "text": "",
+          "url": ""
+        }
+      ],
+      "type": "Concours",
+      "lieu": "Prima (shortlisted)",
+      "annee": "2026",
+      "hidden": false,
+      "text": [],
+      "details": [
+        {
+          "label": "Équipe",
+          "value": "Mayeul Teppe-Dupelot"
+        }
+      ],
+      "link": {
+        "label": "",
+        "url": ""
+      },
+      "images": [
+        "gif-prima.gif"
+      ],
+      "layout": "libre",
+      "freeSize": 100,
+      "seed": 1,
+      "heart": {}
     },
     {
       "id": "unaciudaddentrodelaciudad",
