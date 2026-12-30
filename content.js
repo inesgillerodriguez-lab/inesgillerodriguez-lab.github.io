@@ -642,7 +642,7 @@ window.CONTENT = {
         "align": "centre"
       },
       {
-        "image": "capture-decran-2026-12-28-a-18-25-35-2.png",
+        "image": "gif-prima.gif",
         "project": "setentaanosenunacasa",
         "col": 328,
         "width": 328,
