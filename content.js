@@ -669,8 +669,8 @@ window.CONTENT = {
       {
         "image": "gif-prima.gif",
         "project": "prima",
-        "col": 458,
-        "width": 450,
+        "col": 410,
+        "width": 405,
         "offset": 0,
         "caption": "",
         "align": "droite"
@@ -678,7 +678,7 @@ window.CONTENT = {
       {
         "image": "ciudad-1.jpg",
         "project": "unaciudaddentrodelaciudad",
-        "col": 370,
+        "col": 581,
         "width": 370,
         "offset": 0,
         "caption": "",
